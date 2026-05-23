@@ -502,7 +502,10 @@ section { scroll-margin-top: 85px; }
   padding: 1.25rem;
   background-color: var(--card-color);
   font-size: 1.2rem;
-  max-width: 100%;
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+  border-radius: 12px;
   display: flex;
   justify-content: center;
   position: relative;
