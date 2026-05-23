@@ -1,18 +1,18 @@
 {
   "files": {
     "main.css": "/my-react-portfolio/static/css/main.42e1a1e6.css",
-    "main.js": "/my-react-portfolio/static/js/main.d59ab5dc.js",
+    "main.js": "/my-react-portfolio/static/js/main.b44e0331.js",
     "static/js/453.b7e731bb.chunk.js": "/my-react-portfolio/static/js/453.b7e731bb.chunk.js",
+    "static/media/MyResume.jpg": "/my-react-portfolio/static/media/MyResume.1f81822b4f7fd4cf36a2.jpg",
     "static/media/Me.jpg": "/my-react-portfolio/static/media/Me.446693f65cf2b985a4f9.jpg",
-    "static/media/MyResume.jpg": "/my-react-portfolio/static/media/MyResume.a294ada0f8bfbe179a56.jpg",
     "static/media/dremio.svg": "/my-react-portfolio/static/media/dremio.b49b10123a480074436c7822a1699bb3.svg",
     "index.html": "/my-react-portfolio/index.html",
     "main.42e1a1e6.css.map": "/my-react-portfolio/static/css/main.42e1a1e6.css.map",
-    "main.d59ab5dc.js.map": "/my-react-portfolio/static/js/main.d59ab5dc.js.map",
+    "main.b44e0331.js.map": "/my-react-portfolio/static/js/main.b44e0331.js.map",
     "453.b7e731bb.chunk.js.map": "/my-react-portfolio/static/js/453.b7e731bb.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.42e1a1e6.css",
-    "static/js/main.d59ab5dc.js"
+    "static/js/main.b44e0331.js"
   ]
 }
