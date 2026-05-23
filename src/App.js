@@ -466,7 +466,7 @@ function App() {
         {/* Role cycling typewriter */}
         <h2 className={`role-typer entrance-2 ${loaded ? "entrance-visible" : ""}`}>
           <ReactTyped
-            strings={["CS Student", "Aspiring Software Developer", "Lifelong Learner"]}
+            strings={["CS Student", "Full Stack Developer", "Lifelong Learner"]}
             typeSpeed={60}
             backSpeed={35}
             backDelay={1800}
@@ -481,7 +481,7 @@ function App() {
           <img src={Me} alt="Description" width="300" />
           <div className="Info">
             <p>
-              I'm a Junior at Cal State University of Long Beach
+              I'm a Senior at Cal State University of Long Beach
               working towards my Bachelor's Degree in Computer Science. I'm passionate about technology and
               intrigued by the way it shapes our world. I enjoy tackling challenging problems
               to discover creative solutions. In my free time, you'll see me hitting the gym, playing my flute,
@@ -498,17 +498,22 @@ function App() {
 
         <div className="experience-cards">
           {[
-            { id: 'card1', front: 'Junior Achievement Intern', date: 'Jul. 2025 - Present', points: [
+            { id: 'card1', front: 'AMD - Full Stack Engineer', date: 'Sep. 2025 - Present', points: [
+              'Built backend APIs and UI features for a global app managing 10,000+ devices.',
+              'Deployed containerized services with Docker and Kubernetes.',
+              'Integrated AI-powered features using Model Context Protocol (MCP).',
+            ]},
+            { id: 'card2', front: 'Junior Achievement Intern', date: 'Jul. 2025 - Present', points: [
               'Collaborated on targeted email campaigns to secure corporate funding for children\'s financial literacy programs.',
               'Supported a Vans campaign funding student career readiness, financial literacy, and business development initiatives.',
               'Trained team members to leverage social media for broader reach and engagement.',
             ]},
-            { id: 'card2', front: 'Optimus Learning School', date: 'Jul. 2024 - Jan. 2025', points: [
+            { id: 'card3', front: 'Optimus Learning School', date: 'Jul. 2024 - Jan. 2025', points: [
               'Instructed K–6 students in summer and after-school programs, supporting learning strategies, discipline, and character development.',
               'Designed and delivered engaging, age-appropriate lessons for groups of up to 20 students.',
               'Provided individualized support to select students, leading to measurable academic improvement.',
             ]},
-            { id: 'card3', front: 'Best Buy', date: 'Oct. 2023 - Jan. 2024', points: [
+            { id: 'card4', front: 'Best Buy', date: 'Oct. 2023 - Jan. 2024', points: [
               'Managed inventory for 200+ SKUs, conducting regular audits to maintain 90% accuracy.',
               'Assisted an average of 50 customers weekly by providing product guidance and support.',
               'Helped execute timely promotional displays, contributing to increased sales during campaigns.',
