@@ -498,7 +498,7 @@ function App() {
 
         <div className="experience-cards">
           {[
-            { id: 'card1', front: 'AMD - Full Stack Engineer', date: 'Sep. 2025 - Present', points: [
+            { id: 'card1', front: 'AMD - Full Stack Engineer Intern', date: 'Sep. 2025 - Present', points: [
               'Built backend APIs and UI features for a global app managing 10,000+ devices.',
               'Deployed containerized services with Docker and Kubernetes.',
               'Integrated AI-powered features using Model Context Protocol (MCP).',
