@@ -466,7 +466,7 @@ function App() {
         {/* Role cycling typewriter */}
         <h2 className={`role-typer entrance-2 ${loaded ? "entrance-visible" : ""}`}>
           <ReactTyped
-            strings={["CS Student", "Full Stack Developer", "Lifelong Learner"]}
+            strings={["CS Student", "Full Stack Intern", "Lifelong Learner"]}
             typeSpeed={60}
             backSpeed={35}
             backDelay={1800}
